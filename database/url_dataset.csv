@@ -1,0 +1,187 @@
+url,label
+http://google.com/home, not spam
+http://free-money.xyz/offer, spam
+http://github.com/login, not spam
+http://win-prize-now.click/free, spam
+http://amazon.in/product, not spam
+http://microsoft.com/login, not spam
+http://cheap-loans-online.biz/free, spam
+http://wikipedia.org/wiki, not spam
+http://click-fast-cash.ru/offer, spam
+http://linkedin.com/in, not spam
+http://apple.com/store, not spam
+http://get-rich-quick.site/free, spam
+http://stackoverflow.com/questions, not spam
+http://crypto-doubler.net/bonus, spam
+http://github.com/explore, not spam
+http://google.com/search, not spam
+http://win-prize-now.click/offer, spam
+http://amazon.in/deals, not spam
+http://free-money.xyz/bonus, spam
+http://microsoft.com/products, not spam
+http://cheap-loans-online.biz/apply, spam
+http://wikipedia.org/article, not spam
+http://click-fast-cash.ru/deal, spam
+http://linkedin.com/jobs, not spam
+http://apple.com/iphone, not spam
+http://get-rich-quick.site/offer, spam
+http://stackoverflow.com/tags, not spam
+http://crypto-doubler.net/free, spam
+http://github.com/pulls, not spam
+http://google.com/maps, not spam
+http://win-prize-now.click/bonus, spam
+http://amazon.in/cart, not spam
+http://free-money.xyz/deal, spam
+http://microsoft.com/support, not spam
+http://cheap-loans-online.biz/instant, spam
+http://wikipedia.org/history, not spam
+http://click-fast-cash.ru/free, spam
+http://linkedin.com/feed, not spam
+http://apple.com/mac, not spam
+http://get-rich-quick.site/bonus, spam
+http://stackoverflow.com/users, not spam
+http://crypto-doubler.net/offer, spam
+http://github.com/issues, not spam
+http://google.com/news, not spam
+http://win-prize-now.click/deal, spam
+http://amazon.in/orders, not spam
+http://free-money.xyz/free, spam
+http://microsoft.com/office, not spam
+http://cheap-loans-online.biz/fast, spam
+http://wikipedia.org/science, not spam
+http://click-fast-cash.ru/bonus, spam
+http://linkedin.com/learning, not spam
+http://apple.com/ipad, not spam
+http://get-rich-quick.site/deal, spam
+http://stackoverflow.com/jobs, not spam
+http://crypto-doubler.net/deal, spam
+http://github.com/marketplace, not spam
+http://google.com/drive, not spam
+http://win-prize-now.click/freecash, spam
+http://amazon.in/wishlist, not spam
+http://free-money.xyz/cash, spam
+http://microsoft.com/windows, not spam
+http://cheap-loans-online.biz/loan, spam
+http://wikipedia.org/math, not spam
+http://click-fast-cash.ru/cash, spam
+http://linkedin.com/network, not spam
+http://apple.com/watch, not spam
+http://get-rich-quick.site/cash, spam
+http://stackoverflow.com/answers, not spam
+http://crypto-doubler.net/cash, spam
+http://github.com/actions, not spam
+http://google.com/photos, not spam
+http://win-prize-now.click/cash, spam
+http://amazon.in/reviews, not spam
+http://free-money.xyz/win, spam
+http://microsoft.com/cloud, not spam
+http://cheap-loans-online.biz/money, spam
+http://wikipedia.org/tech, not spam
+http://click-fast-cash.ru/money, spam
+http://linkedin.com/company, not spam
+http://apple.com/tv, not spam
+http://get-rich-quick.site/money, spam
+http://stackoverflow.com/documentation, not spam
+http://crypto-doubler.net/money, spam
+http://github.com/security, not spam
+http://google.com/mail, not spam
+http://win-prize-now.click/money, spam
+http://amazon.in/help, not spam
+http://free-money.xyz/prize, spam
+http://microsoft.com/azure, not spam
+http://cheap-loans-online.biz/prize, spam
+http://wikipedia.org/culture, not spam
+http://click-fast-cash.ru/prize, spam
+http://linkedin.com/sales, not spam
+http://apple.com/support, not spam
+http://get-rich-quick.site/prize, spam
+http://stackoverflow.com/teams, not spam
+http://crypto-doubler.net/prize, spam
+http://github.com/discussions, not spam
+http://google.com/calendar, not spam
+http://win-prize-now.click/prize, spam
+http://amazon.in/prime, not spam
+http://free-money.xyz/reward, spam
+http://microsoft.com/security, not spam
+http://cheap-loans-online.biz/reward, spam
+http://wikipedia.org/geography, not spam
+http://click-fast-cash.ru/reward, spam
+http://linkedin.com/ads, not spam
+http://apple.com/music, not spam
+http://get-rich-quick.site/reward, spam
+http://stackoverflow.com/blog, not spam
+http://crypto-doubler.net/reward, spam
+http://github.com/releases, not spam
+http://google.com/docs, not spam
+http://win-prize-now.click/reward, spam
+http://amazon.in/gift, not spam
+http://free-money.xyz/offer1, spam
+http://microsoft.com/teams, not spam
+http://cheap-loans-online.biz/offer1, spam
+http://wikipedia.org/law, not spam
+http://click-fast-cash.ru/offer1, spam
+http://linkedin.com/events, not spam
+http://apple.com/developer, not spam
+http://get-rich-quick.site/offer1, spam
+http://stackoverflow.com/collectives, not spam
+http://crypto-doubler.net/offer1, spam
+http://github.com/topics, not spam
+http://google.com/books, not spam
+http://win-prize-now.click/offer1, spam
+http://amazon.in/books, not spam
+http://free-money.xyz/deal1, spam
+http://microsoft.com/store, not spam
+http://cheap-loans-online.biz/deal1, spam
+http://wikipedia.org/biology, not spam
+http://click-fast-cash.ru/deal1, spam
+http://linkedin.com/pulse, not spam
+http://apple.com/business, not spam
+http://get-rich-quick.site/deal1, spam
+http://stackoverflow.com/help, not spam
+http://crypto-doubler.net/deal1, spam
+http://github.com/trending, not spam
+http://google.com/finance, not spam
+http://win-prize-now.click/deal1, spam
+http://amazon.in/electronics, not spam
+http://free-money.xyz/free1, spam
+http://microsoft.com/xbox, not spam
+http://cheap-loans-online.biz/free1, spam
+http://wikipedia.org/physics, not spam
+http://click-fast-cash.ru/free1, spam
+http://linkedin.com/groups, not spam
+http://apple.com/education, not spam
+http://get-rich-quick.site/free1, spam
+http://stackoverflow.com/research, not spam
+http://crypto-doubler.net/free1, spam
+http://github.com/sponsors, not spam
+http://google.com/travel, not spam
+http://win-prize-now.click/free1, spam
+http://amazon.in/fashion, not spam
+http://free-money.xyz/cash1, spam
+http://microsoft.com/dev, not spam
+http://cheap-loans-online.biz/cash1, spam
+http://wikipedia.org/chemistry, not spam
+http://click-fast-cash.ru/cash1, spam
+http://linkedin.com/talent, not spam
+http://apple.com/careers, not spam
+http://get-rich-quick.site/cash1, spam
+http://stackoverflow.com/insights, not spam
+http://crypto-doubler.net/cash1, spam
+http://github.com/enterprise, not spam
+http://google.com/earth, not spam
+http://win-prize-now.click/cash1, spam
+http://amazon.in/sports, not spam
+http://free-money.xyz/win1, spam
+http://microsoft.com/edge, not spam
+http://cheap-loans-online.biz/win1, spam
+http://wikipedia.org/economics, not spam
+http://click-fast-cash.ru/win1, spam
+http://linkedin.com/services, not spam
+http://apple.com/newsroom, not spam
+http://get-rich-quick.site/win1, spam
+http://stackoverflow.com/labs, not spam
+http://crypto-doubler.net/win1, spam
+http://github.com/codespaces, not spam
+http://google.com/alerts, not spam
+http://win-prize-now.click/win1, spam
+http://amazon.in/auto, not spam

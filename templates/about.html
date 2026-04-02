@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:0px;
+        }
+        header{
+            background-color: rgb(60, 60, 60);
+            border: 1px solid black;
+            color:white;
+            padding:20px;
+            overflow: hidden;
+        }
+        .container_header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .head_center ul{
+            list-style: none;
+            display:flex;
+            gap:20px;
+        }
+        .head_center li{
+            cursor: pointer;
+        }
+        .head_right button{
+            padding:10px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+        .head_center a {
+            text-decoration: none;
+            color: white;
+        }
+        .head_center a:hover {
+            color: white;
+        }
+    </style>
+</head>
+<body style="background-color: rgba(60, 60, 60, 0.8);">
+    <header>
+        <div class="container_header">
+            <div class="head_left">
+                <h2>Scamminder</h2>
+            </div>
+            <div class="head_center">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="About.html">About Us</a></li>
+                    <li><a href="contect.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="head_right">
+                <a href="login.html">
+                    <button>Login</button>
+                </a>
+                <button>Signup</button>
+            </div>
+        </div>
+        <div class="main"></div>
+    </header>
+</body>
+</html>

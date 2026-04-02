@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        body{
+            display: flex;
+            flex-direction: column;
+            background-color: rgba(60, 60, 60, 0.8);
+            justify-content: center;
+            align-items: center;
+            height: auto;
+            overflow-y: auto;
+        }
+        header{
+            width: 100%;
+            border: 1px solid black;
+        }
+        .container_header{
+            width: 100%;
+            height: 50px;
+            display:flex;
+            background-color: rgb(60, 60, 60);
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            color: white;
+        }
+        .head_center ol{
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        .head_left{
+            padding:10px;
+            margin:0px;
+        }
+        .head_right{
+            text-align: right;
+        }
+        .head_center{
+            text-align: center;
+        }
+        .head_ol{
+            float: left;
+            list-style: none;
+            cursor: pointer;
+        }
+        .head_right button{
+            margin: 5px;
+            padding:4px;
+            border-radius: 8px;
+            border: none;
+        }
+        .head_ol li:hover{
+            color:white;
+            background-color: rgb(47, 35, 35);
+            border-radius: 10px;
+            padding: 4px;
+            margin: 4px;
+        }
+        .head_right button:hover{
+            color:white;
+            border-radius: 10px;
+            padding: 4px;
+            margin: 4px;
+        }
+        .head_right button:active{
+            color:white;
+            border-radius: 10px;
+            padding: 4px;
+            margin: 4px;
+        }
+        .middle{
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding:15px;
+            margin: 10px;
+        }
+        .text_box{
+            width: 500px;
+            padding: 30px;
+            margin: 40px;
+            background-color: rgba(60, 60, 60, 0.2);
+            border-radius: 20px;
+            color: white;
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .text_box input{
+            flex: 1;
+            padding: 15px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+        }
+        .text_box button{
+            border: 1px solid black;
+            padding: 15px 20px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        .text_check {
+            width: 500px;
+            padding: 30px;
+            margin: 40px;
+            background-color: rgba(60, 60, 60, 0.2);
+            border-radius: 20px;
+            color: white;
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .text_check input {
+            flex: 1;
+            padding: 15px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+        }
+        .text_check button {
+            border: 1px solid black;
+            padding: 15px 20px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        .text_box, .text_check {
+            margin: 40px auto;
+        }
+        .image_section {
+            margin:5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30px;
+        }
+        .image_box {
+            background-color: rgba(60, 60, 60, 0.3);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            color: white; 
+            border: 1px solid black;
+            width: 400px;
+        }
+        .image_box input[type="file"] {
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        #preview {
+            max-width: 100%;
+            max-height: 250px;
+            margin-top: 15px;
+            border-radius: 12px;
+            display: none;
+            object-fit: cover;
+            border: 2px solid #ccc;
+        }
+        .image_box button {
+            margin-top: 15px;
+            padding: 12px 20px;
+            border-radius: 10px;
+            border: none;
+            color: black;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .image_box div {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+        .head_center a {
+            text-decoration: none;
+            color: white;
+        }
+        .head_center a:hover {
+            color: white;
+        }
+        .display_result p{
+            max-width: 150px;
+            text-align: center;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container_header">
+            <div class="head_left">
+                <h2><i class="ri-ai">Scamminder</i></h2>
+            </div>
+            <div class="head_center">
+                <ol class="head_ol">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact us</a></li>
+                </ol>
+            </div>
+            <div class="head_right">
+                <a href="login.html">
+                    <button>Login</button>
+                </a>
+                <a href="signup.html">
+                    <button>Signup</button>
+                </a>
+            </div>
+        </div>
+    </header><hr>
+    <div class="middle">
+        <h1>Free Scam Detector: Check if a Website is Safe</h1><br><br>
+        <h4>Check url:</h4>
+        <div class="text_box">
+            <input type="text" id="urlInput" placeholder="Enter website URL...">
+            <button onclick="checkURL()">Search</button>
+        </div>
+        <div class="display_result" style="text-align: center;">
+            <p id="result"></p>
+        </div>
+    </div>
+    <h3>Check text:</h3>
+    <div style="text-align: center;">
+        <div  class="text_check">
+            <input type="text" id="textInput" placeholder="Enter text of email ....">
+            <button onclick="checkTEXT()">Check</button>
+        </div>
+    </div>
+    <h4>Check image:</h4>
+    <div class="image_section">
+        <div class="image_box">
+            <div style="display:flex; gap:10px; align-items:center; justify-content:center;">
+                <input type="file" id="imageInput" accept="image/*">
+                <button onclick="checkImage()">Check</button>
+            </div>
+            <img id="preview" src="" alt="Image Preview">
+        </div>
+    </div>
+    <script>
+        async function checkURL() {
+            const url = document.getElementById('urlInput').value.trim();
+            const resultEl = document.getElementById('result');
+
+            if (!url) {
+                resultEl.innerHTML = "<h2>⚠️ Please enter a URL</h2><p>Input cannot be empty.</p>";
+                return;
+            }
+
+            try {
+                const response = await fetch("http://127.0.0.1:8000/predict", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({ url })
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Server error ${response.status}`);
+                }
+
+                const data = await response.json();
+
+                const message = data.prediction === 1
+                    ? `<h2>⚠️ Scam URL</h2><p>The URL <strong>${url}</strong> looks suspicious. Avoid entering sensitive data.</p>`
+                    : `<h2>✅ Safe URL</h2><p>The URL <strong>${url}</strong> seems safe based on this prediction.</p>`;
+
+                resultEl.innerHTML = message;
+            } catch (error) {
+                resultEl.innerHTML = `<h2>❌ Error</h2><p>Could not evaluate URL. ${error.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>
